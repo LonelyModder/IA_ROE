@@ -1,0 +1,11 @@
+﻿{
+	"name":	"Iron Age: Rise of Empires",
+	"id":	"ancienthronicles.ironageriseofempires",
+	"version":	"0.1",
+	"supported_game_version":	"1.*",
+	"short_description":	"This is version of Imperator mod called Iron Age for Europa Universalis 5.",
+	"tags":	["Balance", "Characters", "Culture & Art", "Events", "Flags", "Gameplay", "Government and Estates", "Historical", "International Organizations", "Loading Screen", "Map", "Military", "Missions", "Overhaul", "Religion", "Textures", "Trade and Economics"],
+	"relationships":	[],
+	"game_custom_data":	{
+}
+}
